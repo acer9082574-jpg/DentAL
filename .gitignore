@@ -1,0 +1,5 @@
+﻿*.exe
+*.vsix
+node_modules/
+dist/
+build/
